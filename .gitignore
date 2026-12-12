@@ -33,10 +33,13 @@ build/
 ### VS Code ###
 .vscode/
 meili_data/
-docs/
 ### Environment / Secrets ###
 .env
 **/src/main/resources/application.yml
 **/src/main/resources/application-dat.yml
 
 **/src/main/resources/models
+# Local TLS material (production certificates live in Docker volumes)
+/nginx/certs/
+/letsencrypt/
+/certbot/
